@@ -1,3 +1,4 @@
+[Uploading для доклада.docx…]()
 # lab-3
 1.Архитектура программного средства.
 <img width="1920" height="1080" alt="2026-11-11_21-43-15" src="https://github.com/user-attachments/assets/4b9f5194-c31f-4b7d-89e4-5f5e0cd7618c" />
