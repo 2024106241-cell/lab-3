@@ -1,3 +1,4 @@
+[Архитектура Андрейчик ЦМК 41.docx](https://github.com/user-attachments/files/35975324/41.docx)
 [для доклада.docx](https://github.com/user-attachments/files/35971307/default.docx)
 # lab-3
 1.Архитектура программного средства.
