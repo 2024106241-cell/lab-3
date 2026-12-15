@@ -1,3 +1,4 @@
+[доклад.docx](https://github.com/user-attachments/files/36379993/default.docx)
 [Архитектура Андрейчик ЦМК 41.docx](https://github.com/user-attachments/files/35975324/41.docx)
 [для доклада.docx](https://github.com/user-attachments/files/35971307/default.docx)
 # lab-3
