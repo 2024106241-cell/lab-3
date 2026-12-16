@@ -11,3 +11,4 @@
 <img width="250" height="260" alt="IMG_20261114_202145" src="https://github.com/user-attachments/assets/a76cd37d-5449-4ddf-982f-a8c43009726e" />
 [информация для доклада.docx](https://github.com/user-attachments/files/35971300/default.docx)
 [Uploading для доклада.docx…]()
+[Презентация.pdf](https://github.com/user-attachments/files/36419232/default.pdf)
